@@ -1,0 +1,81 @@
+{
+  "repos": 3,
+  "commits": 1125,
+  "loc": 81557,
+  "since": "2026-09-25",
+  "log": [
+    {
+      "sha": "21ac82d",
+      "date": "2026-12-15",
+      "msg": "Instagram: poll webhookdan oldin ko'rsa ham bitta xabar ikki marta kelmaydi",
+      "repo": "AI2"
+    },
+    {
+      "sha": "bdd9caf",
+      "date": "2026-12-15",
+      "msg": "Instagram: o'chirilmagan xabar «o'chirdi» deb kelmaydi — webhook va poll ID'lari bog'landi",
+      "repo": "AI2"
+    },
+    {
+      "sha": "531931f",
+      "date": "2026-12-15",
+      "msg": "Instagram: tez javob bersangiz avtojavob ketmaydi — javob xabar vaqti bo'yicha tekshiriladi",
+      "repo": "AI2"
+    },
+    {
+      "sha": "7e52568",
+      "date": "2026-12-15",
+      "msg": "Instagram poll: Meta \"reduce data\" xatosida shu siklda qayta urinadi, hajm doimiy kichraymaydi",
+      "repo": "AI2"
+    },
+    {
+      "sha": "c59519b",
+      "date": "2026-12-15",
+      "msg": "Chat shari: tepa-pastga «tiq-tiq» sakramaydi — tebranish olib tashlandi",
+      "repo": "web-bot"
+    },
+    {
+      "sha": "0d02ecc",
+      "date": "2026-12-15",
+      "msg": "Chat shari: qayta yuklanganda orqada eski ko'k shar chiqmaydi",
+      "repo": "web-bot"
+    },
+    {
+      "sha": "64e8102",
+      "date": "2026-12-15",
+      "msg": "Chat shari (orb.mp4): tiqillamay, sezdirmay aylanadi",
+      "repo": "web-bot"
+    },
+    {
+      "sha": "03f5414",
+      "date": "2026-12-15",
+      "msg": "Mavzu tugmasi: ushlab sekin tortiladi, quyosh sekin chiqadi, qotmaydi",
+      "repo": "web-bot"
+    },
+    {
+      "sha": "6eec1fe",
+      "date": "2026-12-10",
+      "msg": "Ilova 3.5.3: yordam chati support.bilolsai.uz da",
+      "repo": "bilolsai-app"
+    },
+    {
+      "sha": "7264f0a",
+      "date": "2026-12-10",
+      "msg": "Ilova 3.5.2: yordam chati admchat.bilolsai.uz da (hisob bilan o'tadi)",
+      "repo": "bilolsai-app"
+    },
+    {
+      "sha": "011e7e3",
+      "date": "2026-12-09",
+      "msg": "Android 3.5.1: qorni tozalash animatsiyasi silliq, eski telefonlar uchun yengil",
+      "repo": "bilolsai-app"
+    },
+    {
+      "sha": "790629c",
+      "date": "2026-12-09",
+      "msg": "Android 3.5.0: AI'ga yozayotganda qor uyumi va tugmalar yozish maydonini to'smaydi",
+      "repo": "bilolsai-app"
+    }
+  ],
+  "updated": "2026-12-15"
+}
