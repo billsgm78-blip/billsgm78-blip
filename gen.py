@@ -39,37 +39,47 @@ def api(path, token):
         return json.load(r), r.headers.get("Link", "")
 
 
-def fetch(token):
-    d = {"repos": len(REPOS), "commits": 0, "loc": 0, "since": None, "log": []}
+def repo_stats(repo, token):
+    _, link = api(f"repos/{USER}/{repo}/commits?per_page=1", token)
+    m = re.search(r'page=(\d+)>; rel="last"', link)
+    commits = int(m.group(1)) if m else 1
+    meta, _ = api(f"repos/{USER}/{repo}", token)
+    rows, _ = api(f"repos/{USER}/{repo}/commits?per_page=4", token)
+    log = [{"sha": c["sha"][:7], "date": c["commit"]["author"]["date"][:10],
+            "msg": c["commit"]["message"].split("\n")[0], "repo": repo} for c in rows]
+    loc = 0
+    with tempfile.TemporaryDirectory() as tmp:
+        url = f"https://x-access-token:{token}@github.com/{USER}/{repo}.git"
+        subprocess.run(["git", "clone", "-q", "--depth", "1", url, tmp], check=True)
+        for p in Path(tmp).rglob("*"):
+            if p.is_file() and p.suffix in CODE_EXT and ".min." not in p.name and ".git" not in p.parts \
+                    and "node_modules" not in p.parts:
+                loc += sum(1 for _ in p.open("rb"))
+    return {"commits": commits, "loc": loc, "since": meta["created_at"][:10], "log": log}
+
+
+def fetch(token, old):
+    """Har repo alohida: bittasi ochilmasa, uning eski raqami qoladi, qolganlari yangilanadi."""
+    per = old.get("per_repo", {})
     for repo in REPOS:
-        _, link = api(f"repos/{USER}/{repo}/commits?per_page=1", token)
-        m = re.search(r'page=(\d+)>; rel="last"', link)
-        d["commits"] += int(m.group(1)) if m else 1
-        meta, _ = api(f"repos/{USER}/{repo}", token)
-        d["since"] = min(filter(None, [d["since"], meta["created_at"][:10]]))
-        rows, _ = api(f"repos/{USER}/{repo}/commits?per_page=4", token)
-        for c in rows:
-            d["log"].append({"sha": c["sha"][:7], "date": c["commit"]["author"]["date"][:10],
-                             "msg": c["commit"]["message"].split("\n")[0], "repo": repo})
-        with tempfile.TemporaryDirectory() as tmp:
-            url = f"https://x-access-token:{token}@github.com/{USER}/{repo}.git"
-            subprocess.run(["git", "clone", "-q", "--depth", "1", url, tmp], check=True)
-            for p in Path(tmp).rglob("*"):
-                if p.is_file() and p.suffix in CODE_EXT and ".min." not in p.name and ".git" not in p.parts \
-                        and "node_modules" not in p.parts:
-                    d["loc"] += sum(1 for _ in p.open("rb"))
-    d["log"].sort(key=lambda c: c["date"], reverse=True)
-    return d
+        try:
+            per[repo] = repo_stats(repo, token)
+            print(f"{repo}: {per[repo]['commits']} commit, {per[repo]['loc']} qator")
+        except Exception as e:
+            print(f"{repo}: o'qib bo'lmadi ({e}) — eski raqami qoldi")
+    if not all(r in per for r in REPOS):  # biror repo hech qachon o'qilmagan — umumiy raqamlarga tegmaymiz
+        return {"per_repo": per}
+    cur = [per[r] for r in REPOS]
+    log = sorted((c for r in cur for c in r["log"]), key=lambda c: c["date"], reverse=True)
+    return {"per_repo": {r: per[r] for r in REPOS}, "repos": len(REPOS), "commits": sum(r["commits"] for r in cur),
+            "loc": sum(r["loc"] for r in cur), "since": min(r["since"] for r in cur), "log": log}
 
 
 def load():
     d = json.loads(DATA.read_text())
     tok = os.environ.get("GH_TOKEN")
     if tok:
-        try:
-            d.update(fetch(tok))
-        except Exception as e:  # tarmoq yoki token xatosi — eski raqamlar bilan chizamiz
-            print("fetch xatosi, eski raqamlar ishlatiladi:", e)
+        d.update(fetch(tok, d))
     d["updated"] = dt.date.today().isoformat()
     DATA.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n")
     return d
