@@ -1,55 +1,55 @@
 {
   "repos": 3,
-  "commits": 1125,
-  "loc": 81557,
+  "commits": 1154,
+  "loc": 84144,
   "since": "2026-09-25",
   "log": [
     {
-      "sha": "21ac82d",
-      "date": "2026-12-15",
-      "msg": "Instagram: poll webhookdan oldin ko'rsa ham bitta xabar ikki marta kelmaydi",
+      "sha": "fe99e63",
+      "date": "2026-12-16",
+      "msg": "Guruh: agentning o'z xabariga reply — o'sha agent javob beradi; ism gapning istalgan joyida",
       "repo": "AI2"
     },
     {
-      "sha": "bdd9caf",
+      "sha": "b7d97b4",
       "date": "2026-12-15",
-      "msg": "Instagram: o'chirilmagan xabar «o'chirdi» deb kelmaydi — webhook va poll ID'lari bog'landi",
+      "msg": "Guruh: reply — murojaat emas; agentlar faqat ism yoki @username bilan chaqirilganda javob beradi",
       "repo": "AI2"
     },
     {
-      "sha": "531931f",
+      "sha": "e82b62e",
       "date": "2026-12-15",
-      "msg": "Instagram: tez javob bersangiz avtojavob ketmaydi — javob xabar vaqti bo'yicha tekshiriladi",
+      "msg": "Hamma AI Groq kalitlarida: biri tugasa darhol keyingisi + adminga botda xabar",
       "repo": "AI2"
     },
     {
-      "sha": "7e52568",
+      "sha": "26d8a99",
       "date": "2026-12-15",
-      "msg": "Instagram poll: Meta \"reduce data\" xatosida shu siklda qayta urinadi, hajm doimiy kichraymaydi",
+      "msg": "Agentlar tezroq: Groq birinchi, buzuq Gemini modeli chetlab o'tiladi; agent ishni o'zi taklif qilib bajaradi",
       "repo": "AI2"
     },
     {
-      "sha": "c59519b",
+      "sha": "60fd95f",
       "date": "2026-12-15",
-      "msg": "Chat shari: tepa-pastga «tiq-tiq» sakramaydi — tebranish olib tashlandi",
+      "msg": "Admin: 3 ta Groq kaliti joyi — biri tugasa keyingisi",
       "repo": "web-bot"
     },
     {
-      "sha": "0d02ecc",
+      "sha": "984611f",
       "date": "2026-12-15",
-      "msg": "Chat shari: qayta yuklanganda orqada eski ko'k shar chiqmaydi",
+      "msg": "Admin: AI agentlar — ⚡ Groq kaliti maydoni (hamma AI uchun), agent kaliti Gemini yoki Groq",
       "repo": "web-bot"
     },
     {
-      "sha": "64e8102",
+      "sha": "f926b4f",
       "date": "2026-12-15",
-      "msg": "Chat shari (orb.mp4): tiqillamay, sezdirmay aylanadi",
+      "msg": "Admin: AI agentlar → 🛰 Faoliyat bo'limi va «Salomga javob» maydoni",
       "repo": "web-bot"
     },
     {
-      "sha": "03f5414",
+      "sha": "681eac2",
       "date": "2026-12-15",
-      "msg": "Mavzu tugmasi: ushlab sekin tortiladi, quyosh sekin chiqadi, qotmaydi",
+      "msg": "AI agentlar: privacy yoqiq botga ogohlantirish",
       "repo": "web-bot"
     },
     {
@@ -77,66 +77,66 @@
       "repo": "bilolsai-app"
     }
   ],
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "per_repo": {
     "AI2": {
-      "commits": 379,
-      "loc": 21151,
+      "commits": 401,
+      "loc": 23456,
       "since": "2026-09-25",
       "log": [
         {
-          "sha": "21ac82d",
-          "date": "2026-12-15",
-          "msg": "Instagram: poll webhookdan oldin ko'rsa ham bitta xabar ikki marta kelmaydi",
+          "sha": "fe99e63",
+          "date": "2026-12-16",
+          "msg": "Guruh: agentning o'z xabariga reply — o'sha agent javob beradi; ism gapning istalgan joyida",
           "repo": "AI2"
         },
         {
-          "sha": "bdd9caf",
+          "sha": "b7d97b4",
           "date": "2026-12-15",
-          "msg": "Instagram: o'chirilmagan xabar «o'chirdi» deb kelmaydi — webhook va poll ID'lari bog'landi",
+          "msg": "Guruh: reply — murojaat emas; agentlar faqat ism yoki @username bilan chaqirilganda javob beradi",
           "repo": "AI2"
         },
         {
-          "sha": "531931f",
+          "sha": "e82b62e",
           "date": "2026-12-15",
-          "msg": "Instagram: tez javob bersangiz avtojavob ketmaydi — javob xabar vaqti bo'yicha tekshiriladi",
+          "msg": "Hamma AI Groq kalitlarida: biri tugasa darhol keyingisi + adminga botda xabar",
           "repo": "AI2"
         },
         {
-          "sha": "7e52568",
+          "sha": "26d8a99",
           "date": "2026-12-15",
-          "msg": "Instagram poll: Meta \"reduce data\" xatosida shu siklda qayta urinadi, hajm doimiy kichraymaydi",
+          "msg": "Agentlar tezroq: Groq birinchi, buzuq Gemini modeli chetlab o'tiladi; agent ishni o'zi taklif qilib bajaradi",
           "repo": "AI2"
         }
       ]
     },
     "web-bot": {
-      "commits": 666,
-      "loc": 53157,
+      "commits": 673,
+      "loc": 53439,
       "since": "2026-09-27",
       "log": [
         {
-          "sha": "c59519b",
+          "sha": "60fd95f",
           "date": "2026-12-15",
-          "msg": "Chat shari: tepa-pastga «tiq-tiq» sakramaydi — tebranish olib tashlandi",
+          "msg": "Admin: 3 ta Groq kaliti joyi — biri tugasa keyingisi",
           "repo": "web-bot"
         },
         {
-          "sha": "0d02ecc",
+          "sha": "984611f",
           "date": "2026-12-15",
-          "msg": "Chat shari: qayta yuklanganda orqada eski ko'k shar chiqmaydi",
+          "msg": "Admin: AI agentlar — ⚡ Groq kaliti maydoni (hamma AI uchun), agent kaliti Gemini yoki Groq",
           "repo": "web-bot"
         },
         {
-          "sha": "64e8102",
+          "sha": "f926b4f",
           "date": "2026-12-15",
-          "msg": "Chat shari (orb.mp4): tiqillamay, sezdirmay aylanadi",
+          "msg": "Admin: AI agentlar → 🛰 Faoliyat bo'limi va «Salomga javob» maydoni",
           "repo": "web-bot"
         },
         {
-          "sha": "03f5414",
+          "sha": "681eac2",
           "date": "2026-12-15",
-          "msg": "Mavzu tugmasi: ushlab sekin tortiladi, quyosh sekin chiqadi, qotmaydi",
+          "msg": "AI agentlar: privacy yoqiq botga ogohlantirish",
           "repo": "web-bot"
         }
       ]
