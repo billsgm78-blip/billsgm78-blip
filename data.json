@@ -1,55 +1,55 @@
 {
   "repos": 3,
-  "commits": 1154,
-  "loc": 84144,
+  "commits": 1168,
+  "loc": 85523,
   "since": "2026-09-25",
   "log": [
     {
-      "sha": "fe99e63",
+      "sha": "d12fb98",
+      "date": "2026-12-17",
+      "msg": "👁 /tozalash: raqamli klaviatura bilan parol (3 urinish, 5 daqiqa)",
+      "repo": "AI2"
+    },
+    {
+      "sha": "10c91fa",
+      "date": "2026-12-17",
+      "msg": "👁 Chat kuzatuvchi: /tozalash (tasdiq bilan), xotira holati, media chegarasi, link bilolsai.uz/tarix",
+      "repo": "AI2"
+    },
+    {
+      "sha": "60faf15",
+      "date": "2026-12-17",
+      "msg": "Orb: Telegram WebView'da qotib qolmaydi — teginishda qayta o'ynaydi, o'ynamasa poster silliq aylanadi",
+      "repo": "web-bot"
+    },
+    {
+      "sha": "e997a65",
+      "date": "2026-12-17",
+      "msg": "Tarix: API bilolsai.uz orqali (onrender ko'rinmaydi), /tarix manzili",
+      "repo": "web-bot"
+    },
+    {
+      "sha": "54f150c",
+      "date": "2026-12-17",
+      "msg": "tarix.html: rasm sahifa ichida ochiladi (yopish, yuklab olish) — boshqa oynaga chiqib ketmaydi",
+      "repo": "web-bot"
+    },
+    {
+      "sha": "b91c296",
       "date": "2026-12-16",
-      "msg": "Guruh: agentning o'z xabariga reply — o'sha agent javob beradi; ism gapning istalgan joyida",
+      "msg": "📜 Chat tarixi: /tarix bir martalik havola beradi; sahifa uchun API (chatlar, yozishma, qidiruv, media)",
       "repo": "AI2"
     },
     {
-      "sha": "b7d97b4",
-      "date": "2026-12-15",
-      "msg": "Guruh: reply — murojaat emas; agentlar faqat ism yoki @username bilan chaqirilganda javob beradi",
+      "sha": "58b3698",
+      "date": "2026-12-16",
+      "msg": "Chat kuzatuvchi: kelgan xabar turi va media yuklanishi logga yoziladi",
       "repo": "AI2"
     },
     {
-      "sha": "e82b62e",
-      "date": "2026-12-15",
-      "msg": "Hamma AI Groq kalitlarida: biri tugasa darhol keyingisi + adminga botda xabar",
-      "repo": "AI2"
-    },
-    {
-      "sha": "26d8a99",
-      "date": "2026-12-15",
-      "msg": "Agentlar tezroq: Groq birinchi, buzuq Gemini modeli chetlab o'tiladi; agent ishni o'zi taklif qilib bajaradi",
-      "repo": "AI2"
-    },
-    {
-      "sha": "60fd95f",
-      "date": "2026-12-15",
-      "msg": "Admin: 3 ta Groq kaliti joyi — biri tugasa keyingisi",
-      "repo": "web-bot"
-    },
-    {
-      "sha": "984611f",
-      "date": "2026-12-15",
-      "msg": "Admin: AI agentlar — ⚡ Groq kaliti maydoni (hamma AI uchun), agent kaliti Gemini yoki Groq",
-      "repo": "web-bot"
-    },
-    {
-      "sha": "f926b4f",
-      "date": "2026-12-15",
-      "msg": "Admin: AI agentlar → 🛰 Faoliyat bo'limi va «Salomga javob» maydoni",
-      "repo": "web-bot"
-    },
-    {
-      "sha": "681eac2",
-      "date": "2026-12-15",
-      "msg": "AI agentlar: privacy yoqiq botga ogohlantirish",
+      "sha": "6e4c254",
+      "date": "2026-12-16",
+      "msg": "📜 tarix.html — chat kuzatuvchi tarixi: chatlar, yozishma, o'chirilgan/tahrirlangan, media, qidiruv",
       "repo": "web-bot"
     },
     {
@@ -77,66 +77,66 @@
       "repo": "bilolsai-app"
     }
   ],
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "per_repo": {
     "AI2": {
-      "commits": 401,
-      "loc": 23456,
+      "commits": 408,
+      "loc": 24507,
       "since": "2026-09-25",
       "log": [
         {
-          "sha": "fe99e63",
+          "sha": "d12fb98",
+          "date": "2026-12-17",
+          "msg": "👁 /tozalash: raqamli klaviatura bilan parol (3 urinish, 5 daqiqa)",
+          "repo": "AI2"
+        },
+        {
+          "sha": "10c91fa",
+          "date": "2026-12-17",
+          "msg": "👁 Chat kuzatuvchi: /tozalash (tasdiq bilan), xotira holati, media chegarasi, link bilolsai.uz/tarix",
+          "repo": "AI2"
+        },
+        {
+          "sha": "b91c296",
           "date": "2026-12-16",
-          "msg": "Guruh: agentning o'z xabariga reply — o'sha agent javob beradi; ism gapning istalgan joyida",
+          "msg": "📜 Chat tarixi: /tarix bir martalik havola beradi; sahifa uchun API (chatlar, yozishma, qidiruv, media)",
           "repo": "AI2"
         },
         {
-          "sha": "b7d97b4",
-          "date": "2026-12-15",
-          "msg": "Guruh: reply — murojaat emas; agentlar faqat ism yoki @username bilan chaqirilganda javob beradi",
-          "repo": "AI2"
-        },
-        {
-          "sha": "e82b62e",
-          "date": "2026-12-15",
-          "msg": "Hamma AI Groq kalitlarida: biri tugasa darhol keyingisi + adminga botda xabar",
-          "repo": "AI2"
-        },
-        {
-          "sha": "26d8a99",
-          "date": "2026-12-15",
-          "msg": "Agentlar tezroq: Groq birinchi, buzuq Gemini modeli chetlab o'tiladi; agent ishni o'zi taklif qilib bajaradi",
+          "sha": "58b3698",
+          "date": "2026-12-16",
+          "msg": "Chat kuzatuvchi: kelgan xabar turi va media yuklanishi logga yoziladi",
           "repo": "AI2"
         }
       ]
     },
     "web-bot": {
-      "commits": 673,
-      "loc": 53439,
+      "commits": 680,
+      "loc": 53767,
       "since": "2026-09-27",
       "log": [
         {
-          "sha": "60fd95f",
-          "date": "2026-12-15",
-          "msg": "Admin: 3 ta Groq kaliti joyi — biri tugasa keyingisi",
+          "sha": "60faf15",
+          "date": "2026-12-17",
+          "msg": "Orb: Telegram WebView'da qotib qolmaydi — teginishda qayta o'ynaydi, o'ynamasa poster silliq aylanadi",
           "repo": "web-bot"
         },
         {
-          "sha": "984611f",
-          "date": "2026-12-15",
-          "msg": "Admin: AI agentlar — ⚡ Groq kaliti maydoni (hamma AI uchun), agent kaliti Gemini yoki Groq",
+          "sha": "e997a65",
+          "date": "2026-12-17",
+          "msg": "Tarix: API bilolsai.uz orqali (onrender ko'rinmaydi), /tarix manzili",
           "repo": "web-bot"
         },
         {
-          "sha": "f926b4f",
-          "date": "2026-12-15",
-          "msg": "Admin: AI agentlar → 🛰 Faoliyat bo'limi va «Salomga javob» maydoni",
+          "sha": "54f150c",
+          "date": "2026-12-17",
+          "msg": "tarix.html: rasm sahifa ichida ochiladi (yopish, yuklab olish) — boshqa oynaga chiqib ketmaydi",
           "repo": "web-bot"
         },
         {
-          "sha": "681eac2",
-          "date": "2026-12-15",
-          "msg": "AI agentlar: privacy yoqiq botga ogohlantirish",
+          "sha": "6e4c254",
+          "date": "2026-12-16",
+          "msg": "📜 tarix.html — chat kuzatuvchi tarixi: chatlar, yozishma, o'chirilgan/tahrirlangan, media, qidiruv",
           "repo": "web-bot"
         }
       ]
