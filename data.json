@@ -1,9 +1,27 @@
 {
   "repos": 3,
-  "commits": 1168,
-  "loc": 85523,
+  "commits": 1173,
+  "loc": 86049,
   "since": "2026-09-25",
   "log": [
+    {
+      "sha": "fcd0fe5",
+      "date": "2026-12-17",
+      "msg": "📸 Instagram boti: /chatlar /tarix /ochirilgan /ovoz /qidir /avto /holat /tozalash /help",
+      "repo": "AI2"
+    },
+    {
+      "sha": "85b5d5b",
+      "date": "2026-12-17",
+      "msg": "Instagram panel: xotira hajmi va parol bilan tozalash (ovozlar yoki hammasi)",
+      "repo": "AI2"
+    },
+    {
+      "sha": "88994cf",
+      "date": "2026-12-17",
+      "msg": "Instagram: o'chirilmagan xabar «o'chirdi» deb chiqmaydi; ovozli xabarlar saqlanadi",
+      "repo": "AI2"
+    },
     {
       "sha": "d12fb98",
       "date": "2026-12-17",
@@ -11,10 +29,16 @@
       "repo": "AI2"
     },
     {
-      "sha": "10c91fa",
+      "sha": "02c4883",
       "date": "2026-12-17",
-      "msg": "👁 Chat kuzatuvchi: /tozalash (tasdiq bilan), xotira holati, media chegarasi, link bilolsai.uz/tarix",
-      "repo": "AI2"
+      "msg": "Instagram panel: 💾 Xotira — hajm (MB) va raqamli klaviatura bilan tozalash",
+      "repo": "web-bot"
+    },
+    {
+      "sha": "eb0fb4f",
+      "date": "2026-12-17",
+      "msg": "Instagram panel: ovozli xabarni tinglash tugmasi",
+      "repo": "web-bot"
     },
     {
       "sha": "60faf15",
@@ -26,30 +50,6 @@
       "sha": "e997a65",
       "date": "2026-12-17",
       "msg": "Tarix: API bilolsai.uz orqali (onrender ko'rinmaydi), /tarix manzili",
-      "repo": "web-bot"
-    },
-    {
-      "sha": "54f150c",
-      "date": "2026-12-17",
-      "msg": "tarix.html: rasm sahifa ichida ochiladi (yopish, yuklab olish) — boshqa oynaga chiqib ketmaydi",
-      "repo": "web-bot"
-    },
-    {
-      "sha": "b91c296",
-      "date": "2026-12-16",
-      "msg": "📜 Chat tarixi: /tarix bir martalik havola beradi; sahifa uchun API (chatlar, yozishma, qidiruv, media)",
-      "repo": "AI2"
-    },
-    {
-      "sha": "58b3698",
-      "date": "2026-12-16",
-      "msg": "Chat kuzatuvchi: kelgan xabar turi va media yuklanishi logga yoziladi",
-      "repo": "AI2"
-    },
-    {
-      "sha": "6e4c254",
-      "date": "2026-12-16",
-      "msg": "📜 tarix.html — chat kuzatuvchi tarixi: chatlar, yozishma, o'chirilgan/tahrirlangan, media, qidiruv",
       "repo": "web-bot"
     },
     {
@@ -77,44 +77,56 @@
       "repo": "bilolsai-app"
     }
   ],
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "per_repo": {
     "AI2": {
-      "commits": 408,
-      "loc": 24507,
+      "commits": 411,
+      "loc": 24967,
       "since": "2026-09-25",
       "log": [
+        {
+          "sha": "fcd0fe5",
+          "date": "2026-12-17",
+          "msg": "📸 Instagram boti: /chatlar /tarix /ochirilgan /ovoz /qidir /avto /holat /tozalash /help",
+          "repo": "AI2"
+        },
+        {
+          "sha": "85b5d5b",
+          "date": "2026-12-17",
+          "msg": "Instagram panel: xotira hajmi va parol bilan tozalash (ovozlar yoki hammasi)",
+          "repo": "AI2"
+        },
+        {
+          "sha": "88994cf",
+          "date": "2026-12-17",
+          "msg": "Instagram: o'chirilmagan xabar «o'chirdi» deb chiqmaydi; ovozli xabarlar saqlanadi",
+          "repo": "AI2"
+        },
         {
           "sha": "d12fb98",
           "date": "2026-12-17",
           "msg": "👁 /tozalash: raqamli klaviatura bilan parol (3 urinish, 5 daqiqa)",
           "repo": "AI2"
-        },
-        {
-          "sha": "10c91fa",
-          "date": "2026-12-17",
-          "msg": "👁 Chat kuzatuvchi: /tozalash (tasdiq bilan), xotira holati, media chegarasi, link bilolsai.uz/tarix",
-          "repo": "AI2"
-        },
-        {
-          "sha": "b91c296",
-          "date": "2026-12-16",
-          "msg": "📜 Chat tarixi: /tarix bir martalik havola beradi; sahifa uchun API (chatlar, yozishma, qidiruv, media)",
-          "repo": "AI2"
-        },
-        {
-          "sha": "58b3698",
-          "date": "2026-12-16",
-          "msg": "Chat kuzatuvchi: kelgan xabar turi va media yuklanishi logga yoziladi",
-          "repo": "AI2"
         }
       ]
     },
     "web-bot": {
-      "commits": 680,
-      "loc": 53767,
+      "commits": 682,
+      "loc": 53833,
       "since": "2026-09-27",
       "log": [
+        {
+          "sha": "02c4883",
+          "date": "2026-12-17",
+          "msg": "Instagram panel: 💾 Xotira — hajm (MB) va raqamli klaviatura bilan tozalash",
+          "repo": "web-bot"
+        },
+        {
+          "sha": "eb0fb4f",
+          "date": "2026-12-17",
+          "msg": "Instagram panel: ovozli xabarni tinglash tugmasi",
+          "repo": "web-bot"
+        },
         {
           "sha": "60faf15",
           "date": "2026-12-17",
@@ -125,18 +137,6 @@
           "sha": "e997a65",
           "date": "2026-12-17",
           "msg": "Tarix: API bilolsai.uz orqali (onrender ko'rinmaydi), /tarix manzili",
-          "repo": "web-bot"
-        },
-        {
-          "sha": "54f150c",
-          "date": "2026-12-17",
-          "msg": "tarix.html: rasm sahifa ichida ochiladi (yopish, yuklab olish) — boshqa oynaga chiqib ketmaydi",
-          "repo": "web-bot"
-        },
-        {
-          "sha": "6e4c254",
-          "date": "2026-12-16",
-          "msg": "📜 tarix.html — chat kuzatuvchi tarixi: chatlar, yozishma, o'chirilgan/tahrirlangan, media, qidiruv",
           "repo": "web-bot"
         }
       ]
