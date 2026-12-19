@@ -1,9 +1,27 @@
 {
   "repos": 3,
-  "commits": 1173,
-  "loc": 86049,
+  "commits": 1176,
+  "loc": 86142,
   "since": "2026-09-25",
   "log": [
+    {
+      "sha": "9a35139",
+      "date": "2026-12-19",
+      "msg": "Trafik: JSON javoblar gzip bilan, zaxira 30 daqiqada bir, admin onlayn oynasi 10 s",
+      "repo": "AI2"
+    },
+    {
+      "sha": "0f2ea23",
+      "date": "2026-12-19",
+      "msg": "Trafikni kamaytirish: admin panel 5 s, ping 3 s, Instagram panel 4 s, site-status 30 s",
+      "repo": "web-bot"
+    },
+    {
+      "sha": "fef329d",
+      "date": "2026-12-18",
+      "msg": "dbsync: Render trafigini yemasin — 15 daqiqada bir, media keshisiz, o'zgarmasa yubormaydi",
+      "repo": "AI2"
+    },
     {
       "sha": "fcd0fe5",
       "date": "2026-12-17",
@@ -14,18 +32,6 @@
       "sha": "85b5d5b",
       "date": "2026-12-17",
       "msg": "Instagram panel: xotira hajmi va parol bilan tozalash (ovozlar yoki hammasi)",
-      "repo": "AI2"
-    },
-    {
-      "sha": "88994cf",
-      "date": "2026-12-17",
-      "msg": "Instagram: o'chirilmagan xabar «o'chirdi» deb chiqmaydi; ovozli xabarlar saqlanadi",
-      "repo": "AI2"
-    },
-    {
-      "sha": "d12fb98",
-      "date": "2026-12-17",
-      "msg": "👁 /tozalash: raqamli klaviatura bilan parol (3 urinish, 5 daqiqa)",
       "repo": "AI2"
     },
     {
@@ -44,12 +50,6 @@
       "sha": "60faf15",
       "date": "2026-12-17",
       "msg": "Orb: Telegram WebView'da qotib qolmaydi — teginishda qayta o'ynaydi, o'ynamasa poster silliq aylanadi",
-      "repo": "web-bot"
-    },
-    {
-      "sha": "e997a65",
-      "date": "2026-12-17",
-      "msg": "Tarix: API bilolsai.uz orqali (onrender ko'rinmaydi), /tarix manzili",
       "repo": "web-bot"
     },
     {
@@ -77,13 +77,25 @@
       "repo": "bilolsai-app"
     }
   ],
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "per_repo": {
     "AI2": {
-      "commits": 411,
-      "loc": 24967,
+      "commits": 413,
+      "loc": 25059,
       "since": "2026-09-25",
       "log": [
+        {
+          "sha": "9a35139",
+          "date": "2026-12-19",
+          "msg": "Trafik: JSON javoblar gzip bilan, zaxira 30 daqiqada bir, admin onlayn oynasi 10 s",
+          "repo": "AI2"
+        },
+        {
+          "sha": "fef329d",
+          "date": "2026-12-18",
+          "msg": "dbsync: Render trafigini yemasin — 15 daqiqada bir, media keshisiz, o'zgarmasa yubormaydi",
+          "repo": "AI2"
+        },
         {
           "sha": "fcd0fe5",
           "date": "2026-12-17",
@@ -95,26 +107,20 @@
           "date": "2026-12-17",
           "msg": "Instagram panel: xotira hajmi va parol bilan tozalash (ovozlar yoki hammasi)",
           "repo": "AI2"
-        },
-        {
-          "sha": "88994cf",
-          "date": "2026-12-17",
-          "msg": "Instagram: o'chirilmagan xabar «o'chirdi» deb chiqmaydi; ovozli xabarlar saqlanadi",
-          "repo": "AI2"
-        },
-        {
-          "sha": "d12fb98",
-          "date": "2026-12-17",
-          "msg": "👁 /tozalash: raqamli klaviatura bilan parol (3 urinish, 5 daqiqa)",
-          "repo": "AI2"
         }
       ]
     },
     "web-bot": {
-      "commits": 682,
-      "loc": 53833,
+      "commits": 683,
+      "loc": 53834,
       "since": "2026-09-27",
       "log": [
+        {
+          "sha": "0f2ea23",
+          "date": "2026-12-19",
+          "msg": "Trafikni kamaytirish: admin panel 5 s, ping 3 s, Instagram panel 4 s, site-status 30 s",
+          "repo": "web-bot"
+        },
         {
           "sha": "02c4883",
           "date": "2026-12-17",
@@ -131,12 +137,6 @@
           "sha": "60faf15",
           "date": "2026-12-17",
           "msg": "Orb: Telegram WebView'da qotib qolmaydi — teginishda qayta o'ynaydi, o'ynamasa poster silliq aylanadi",
-          "repo": "web-bot"
-        },
-        {
-          "sha": "e997a65",
-          "date": "2026-12-17",
-          "msg": "Tarix: API bilolsai.uz orqali (onrender ko'rinmaydi), /tarix manzili",
           "repo": "web-bot"
         }
       ]
