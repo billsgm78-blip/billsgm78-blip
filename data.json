@@ -1,9 +1,21 @@
 {
   "repos": 3,
-  "commits": 1176,
-  "loc": 86142,
+  "commits": 1178,
+  "loc": 86211,
   "since": "2026-09-25",
   "log": [
+    {
+      "sha": "40c54bd",
+      "date": "2026-12-20",
+      "msg": "👁 Chat tarixi faqat egasiga: Telegram Mini App imzosi tekshiriladi, boshqalarga «Pashol»",
+      "repo": "AI2"
+    },
+    {
+      "sha": "34eb21d",
+      "date": "2026-12-20",
+      "msg": "tarix: faqat Telegram ichida egasi ochadi, boshqalarga «Pashol»",
+      "repo": "web-bot"
+    },
     {
       "sha": "9a35139",
       "date": "2026-12-19",
@@ -29,12 +41,6 @@
       "repo": "AI2"
     },
     {
-      "sha": "85b5d5b",
-      "date": "2026-12-17",
-      "msg": "Instagram panel: xotira hajmi va parol bilan tozalash (ovozlar yoki hammasi)",
-      "repo": "AI2"
-    },
-    {
       "sha": "02c4883",
       "date": "2026-12-17",
       "msg": "Instagram panel: 💾 Xotira — hajm (MB) va raqamli klaviatura bilan tozalash",
@@ -44,12 +50,6 @@
       "sha": "eb0fb4f",
       "date": "2026-12-17",
       "msg": "Instagram panel: ovozli xabarni tinglash tugmasi",
-      "repo": "web-bot"
-    },
-    {
-      "sha": "60faf15",
-      "date": "2026-12-17",
-      "msg": "Orb: Telegram WebView'da qotib qolmaydi — teginishda qayta o'ynaydi, o'ynamasa poster silliq aylanadi",
       "repo": "web-bot"
     },
     {
@@ -77,13 +77,19 @@
       "repo": "bilolsai-app"
     }
   ],
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "per_repo": {
     "AI2": {
-      "commits": 413,
-      "loc": 25059,
+      "commits": 414,
+      "loc": 25123,
       "since": "2026-09-25",
       "log": [
+        {
+          "sha": "40c54bd",
+          "date": "2026-12-20",
+          "msg": "👁 Chat tarixi faqat egasiga: Telegram Mini App imzosi tekshiriladi, boshqalarga «Pashol»",
+          "repo": "AI2"
+        },
         {
           "sha": "9a35139",
           "date": "2026-12-19",
@@ -101,20 +107,20 @@
           "date": "2026-12-17",
           "msg": "📸 Instagram boti: /chatlar /tarix /ochirilgan /ovoz /qidir /avto /holat /tozalash /help",
           "repo": "AI2"
-        },
-        {
-          "sha": "85b5d5b",
-          "date": "2026-12-17",
-          "msg": "Instagram panel: xotira hajmi va parol bilan tozalash (ovozlar yoki hammasi)",
-          "repo": "AI2"
         }
       ]
     },
     "web-bot": {
-      "commits": 683,
-      "loc": 53834,
+      "commits": 684,
+      "loc": 53839,
       "since": "2026-09-27",
       "log": [
+        {
+          "sha": "34eb21d",
+          "date": "2026-12-20",
+          "msg": "tarix: faqat Telegram ichida egasi ochadi, boshqalarga «Pashol»",
+          "repo": "web-bot"
+        },
         {
           "sha": "0f2ea23",
           "date": "2026-12-19",
@@ -131,12 +137,6 @@
           "sha": "eb0fb4f",
           "date": "2026-12-17",
           "msg": "Instagram panel: ovozli xabarni tinglash tugmasi",
-          "repo": "web-bot"
-        },
-        {
-          "sha": "60faf15",
-          "date": "2026-12-17",
-          "msg": "Orb: Telegram WebView'da qotib qolmaydi — teginishda qayta o'ynaydi, o'ynamasa poster silliq aylanadi",
           "repo": "web-bot"
         }
       ]
