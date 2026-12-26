@@ -1,9 +1,15 @@
 {
   "repos": 3,
-  "commits": 1178,
-  "loc": 86211,
+  "commits": 1179,
+  "loc": 86256,
   "since": "2026-09-25",
   "log": [
+    {
+      "sha": "9920796",
+      "date": "2026-12-25",
+      "msg": "Instagram tozalash: o'chirilgan tarix poll orqali qaytib kelmaydi, eski xabarlar botga qayta yuborilmaydi",
+      "repo": "AI2"
+    },
     {
       "sha": "40c54bd",
       "date": "2026-12-20",
@@ -32,12 +38,6 @@
       "sha": "fef329d",
       "date": "2026-12-18",
       "msg": "dbsync: Render trafigini yemasin — 15 daqiqada bir, media keshisiz, o'zgarmasa yubormaydi",
-      "repo": "AI2"
-    },
-    {
-      "sha": "fcd0fe5",
-      "date": "2026-12-17",
-      "msg": "📸 Instagram boti: /chatlar /tarix /ochirilgan /ovoz /qidir /avto /holat /tozalash /help",
       "repo": "AI2"
     },
     {
@@ -77,13 +77,19 @@
       "repo": "bilolsai-app"
     }
   ],
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "per_repo": {
     "AI2": {
-      "commits": 414,
-      "loc": 25123,
+      "commits": 415,
+      "loc": 25168,
       "since": "2026-09-25",
       "log": [
+        {
+          "sha": "9920796",
+          "date": "2026-12-25",
+          "msg": "Instagram tozalash: o'chirilgan tarix poll orqali qaytib kelmaydi, eski xabarlar botga qayta yuborilmaydi",
+          "repo": "AI2"
+        },
         {
           "sha": "40c54bd",
           "date": "2026-12-20",
@@ -100,12 +106,6 @@
           "sha": "fef329d",
           "date": "2026-12-18",
           "msg": "dbsync: Render trafigini yemasin — 15 daqiqada bir, media keshisiz, o'zgarmasa yubormaydi",
-          "repo": "AI2"
-        },
-        {
-          "sha": "fcd0fe5",
-          "date": "2026-12-17",
-          "msg": "📸 Instagram boti: /chatlar /tarix /ochirilgan /ovoz /qidir /avto /holat /tozalash /help",
           "repo": "AI2"
         }
       ]
