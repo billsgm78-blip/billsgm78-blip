@@ -1,9 +1,21 @@
 {
   "repos": 3,
-  "commits": 1179,
-  "loc": 86256,
+  "commits": 1181,
+  "loc": 86452,
   "since": "2026-09-25",
   "log": [
+    {
+      "sha": "f6bb333",
+      "date": "2026-12-27",
+      "msg": "/getdb: baza bilan birga Render va Vercel o'zgaruvchilari .txt fayl bo'lib keladi (faqat bosh adminga)",
+      "repo": "AI2"
+    },
+    {
+      "sha": "8140d5f",
+      "date": "2026-12-27",
+      "msg": "api/envfile: Vercel o'zgaruvchilarini bosh adminga Telegram fayl qilib yuboradi (HMAC imzo, qiymatlar javobda qaytmaydi)",
+      "repo": "web-bot"
+    },
     {
       "sha": "9920796",
       "date": "2026-12-25",
@@ -35,21 +47,9 @@
       "repo": "web-bot"
     },
     {
-      "sha": "fef329d",
-      "date": "2026-12-18",
-      "msg": "dbsync: Render trafigini yemasin — 15 daqiqada bir, media keshisiz, o'zgarmasa yubormaydi",
-      "repo": "AI2"
-    },
-    {
       "sha": "02c4883",
       "date": "2026-12-17",
       "msg": "Instagram panel: 💾 Xotira — hajm (MB) va raqamli klaviatura bilan tozalash",
-      "repo": "web-bot"
-    },
-    {
-      "sha": "eb0fb4f",
-      "date": "2026-12-17",
-      "msg": "Instagram panel: ovozli xabarni tinglash tugmasi",
       "repo": "web-bot"
     },
     {
@@ -77,13 +77,19 @@
       "repo": "bilolsai-app"
     }
   ],
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "per_repo": {
     "AI2": {
-      "commits": 415,
-      "loc": 25168,
+      "commits": 416,
+      "loc": 25314,
       "since": "2026-09-25",
       "log": [
+        {
+          "sha": "f6bb333",
+          "date": "2026-12-27",
+          "msg": "/getdb: baza bilan birga Render va Vercel o'zgaruvchilari .txt fayl bo'lib keladi (faqat bosh adminga)",
+          "repo": "AI2"
+        },
         {
           "sha": "9920796",
           "date": "2026-12-25",
@@ -101,20 +107,20 @@
           "date": "2026-12-19",
           "msg": "Trafik: JSON javoblar gzip bilan, zaxira 30 daqiqada bir, admin onlayn oynasi 10 s",
           "repo": "AI2"
-        },
-        {
-          "sha": "fef329d",
-          "date": "2026-12-18",
-          "msg": "dbsync: Render trafigini yemasin — 15 daqiqada bir, media keshisiz, o'zgarmasa yubormaydi",
-          "repo": "AI2"
         }
       ]
     },
     "web-bot": {
-      "commits": 684,
-      "loc": 53839,
+      "commits": 685,
+      "loc": 53889,
       "since": "2026-09-27",
       "log": [
+        {
+          "sha": "8140d5f",
+          "date": "2026-12-27",
+          "msg": "api/envfile: Vercel o'zgaruvchilarini bosh adminga Telegram fayl qilib yuboradi (HMAC imzo, qiymatlar javobda qaytmaydi)",
+          "repo": "web-bot"
+        },
         {
           "sha": "34eb21d",
           "date": "2026-12-20",
@@ -131,12 +137,6 @@
           "sha": "02c4883",
           "date": "2026-12-17",
           "msg": "Instagram panel: 💾 Xotira — hajm (MB) va raqamli klaviatura bilan tozalash",
-          "repo": "web-bot"
-        },
-        {
-          "sha": "eb0fb4f",
-          "date": "2026-12-17",
-          "msg": "Instagram panel: ovozli xabarni tinglash tugmasi",
           "repo": "web-bot"
         }
       ]
